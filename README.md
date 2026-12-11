@@ -1,6 +1,12 @@
 # Leakage-Aware Evaluation and Robust Sampling-Frequency Selection for Random Forest Nutrient Soft Sensors
 
-Code, data and results for our Machine Learning semester project at FAST-NUCES Islamabad. We first reproduce a published random forest soft sensor for river nutrients, then test whether its design rules still hold when the test data are properly separated in time from the training data.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25085955.svg)](https://doi.org/10.5281/zenodo.25085955)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3%2B-orange)
+
+Code, data and results for our paper **"Leakage-Aware Evaluation and Robust Sampling-Frequency Selection for Random Forest Nutrient Soft Sensors."** We first reproduce a published random forest soft sensor for river nutrients, then test whether its design rules still hold when the test data are properly separated in time from the training data.
+
+📄 **Paper:** [doi.org/10.5281/zenodo.25085955](https://doi.org/10.5281/zenodo.25085955)
 
 **Base paper:** M. Arhab and J. Huang, "Determination of Optimal Predictors and Sampling Frequency to Develop Nutrient Soft Sensors Using Random Forest," *Sensors*, vol. 23, no. 13, p. 6057, 2023. [doi:10.3390/s23136057](https://doi.org/10.3390/s23136057)
 
@@ -192,7 +198,7 @@ python paper/build_paper.py          # regenerates paper/Phase2_Paper.docx from 
 
 - One experiment: `python run_phase2.py --exp e2`. E2 and E4 read the predictors chosen in E1, so run E1 first.
 - Quick check: `python run_phase2.py --smoke` runs everything on five months of data in a few minutes and writes to `results_smoke/`.
-- Note: the committed `Phase2_Paper.docx` contains final manual edits. Running `build_paper.py` overwrites it with a freshly generated version.
+- Note: the published version of the paper is the one on [Zenodo](https://doi.org/10.5281/zenodo.25085955). Running `build_paper.py` overwrites `Phase2_Paper.docx` with a freshly generated draft.
 
 ### Experiments
 
@@ -243,7 +249,20 @@ The features help nitrate clearly. Orthophosphate at Dunns Bridge stays negative
 
 ## Citation
 
-If you use this code, please cite the base paper:
+If you use this code or build on our results, please cite our paper:
+
+```bibtex
+@misc{hadi2026leakage,
+  author    = {Hadi, Abdul and Hannan, Abdul},
+  title     = {Leakage-Aware Evaluation and Robust Sampling-Frequency Selection for Random Forest Nutrient Soft Sensors},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25085955},
+  url       = {https://doi.org/10.5281/zenodo.25085955}
+}
+```
+
+and the base paper it extends:
 
 ```bibtex
 @article{arhab2023nutrient,
@@ -257,6 +276,10 @@ If you use this code, please cite the base paper:
   doi     = {10.3390/s23136057}
 }
 ```
+
+## Contact
+
+Abdul Hadi: i242599@isb.nu.edu.pk · Abdul Hannan: i242056@isb.nu.edu.pk
 
 ## Acknowledgements
 
