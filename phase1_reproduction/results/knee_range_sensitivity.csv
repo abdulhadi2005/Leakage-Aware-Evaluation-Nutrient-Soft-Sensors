@@ -1,0 +1,15 @@
+case_id,finest_interval_min,n_points,osf_h
+dunns_NO3_N,15,40,2.25
+dunns_NO3_N,30,39,3.25
+dunns_NO3_N,60,37,5.5
+dunns_NO3_N,120,33,13.5
+dunns_NO3_N,240,29,19.25
+dunns_OPO4_P,120,40,10.0
+dunns_OPO4_P,240,39,16.0
+shelby_NO3_N,15,40,1.75
+shelby_NO3_N,30,39,3.25
+shelby_NO3_N,60,37,6.5
+shelby_NO3_N,120,33,9.25
+shelby_NO3_N,240,29,16.0
+shelby_OPO4_P,120,40,12.0
+shelby_OPO4_P,240,39,12.0

@@ -1,0 +1,207 @@
+
+##### 2026-11-16 21:57:28 experiments=['e1', 'e2', 'e3', 'e4']
+== E1 dunns_NO3_N
+  forward selection, RF, random CV
+    ['Flow', 'Temp', 'week_cos', 'DO', 'EC', 'week_sin', 'pH', 'month_sin', 'month_cos']  R2@5=0.996
+  forward selection, RF, blocked CV
+    ['Flow', 'month_cos', 'pH', 'month_sin', 'EC', 'DO', 'Temp', 'week_cos', 'week_sin']  R2@5=0.554
+  forward selection, MLR, random CV
+    ['Flow', 'Temp', 'pH', 'month_sin', 'DO', 'EC', 'week_sin', 'month_cos', 'week_cos']  R2@5=0.443
+  forward selection, MLR, blocked CV
+    ['Flow', 'Temp', 'pH', 'EC', 'DO', 'month_sin', 'week_sin', 'week_cos', 'month_cos']  R2@5=0.329
+  random   MLR:0.439  Nea:0.999  RF:0.997  RF:0.979  RF:0.996
+  blocked  MLR:0.336  Nea:-0.215  RF:0.503  RF:0.499  RF:0.453
+  chrono   MLR:0.343  Nea:-6.531  RF:-0.046  RF:-0.001  RF:-0.015
+== E1 dunns_OPO4_P
+  forward selection, RF, random CV
+    ['week_sin', 'Flow', 'Temp', 'pH', 'week_cos', 'EC', 'DO', 'month_cos', 'month_sin']  R2@5=0.895
+  forward selection, RF, blocked CV
+    ['EC', 'pH', 'Flow', 'Temp', 'month_sin', 'DO', 'month_cos', 'week_cos', 'week_sin']  R2@5=0.264
+  forward selection, MLR, random CV
+    ['month_cos', 'EC', 'week_cos', 'Flow', 'Temp', 'DO', 'pH', 'month_sin', 'week_sin']  R2@5=0.266
+  forward selection, MLR, blocked CV
+    ['EC', 'month_cos', 'DO', 'week_cos', 'pH', 'Temp', 'Flow', 'month_sin', 'week_sin']  R2@5=0.158
+  random   MLR:0.284  Nea:0.959  RF:0.917  RF:0.886  RF:0.912
+  blocked  MLR:-0.113  Nea:0.378  RF:-0.478  RF:-0.122  RF:-0.585
+  chrono   MLR:-0.200  Nea:-1.588  RF:-1.025  RF:-0.813  RF:-1.631
+== E1 shelby_NO3_N
+  forward selection, RF, random CV
+    ['Flow', 'Temp', 'week_sin', 'EC', 'DO', 'pH', 'week_cos', 'month_cos', 'month_sin']  R2@5=0.995
+  forward selection, RF, blocked CV
+    ['Flow', 'month_cos', 'pH', 'DO', 'EC', 'Temp', 'month_sin', 'week_sin', 'week_cos']  R2@5=0.635
+  forward selection, MLR, random CV
+    ['Flow', 'week_cos', 'EC', 'month_sin', 'week_sin', 'pH', 'DO', 'month_cos', 'Temp']  R2@5=0.613
+  forward selection, MLR, blocked CV
+    ['Flow', 'week_cos', 'EC', 'DO', 'month_cos', 'month_sin', 'week_sin', 'pH', 'Temp']  R2@5=0.608
+  random   MLR:0.617  Nea:0.998  RF:0.996  RF:0.992  RF:0.996
+  blocked  MLR:0.616  Nea:0.180  RF:0.554  RF:0.572  RF:0.537
+  chrono   MLR:0.704  Nea:-2.111  RF:0.649  RF:0.645  RF:0.648
+== E1 shelby_OPO4_P
+  forward selection, RF, random CV
+    ['Temp', 'Flow', 'week_sin', 'EC', 'DO', 'pH', 'week_cos', 'month_cos', 'month_sin']  R2@5=0.915
+  forward selection, RF, blocked CV
+    ['DO', 'pH', 'month_cos', 'Flow', 'EC', 'Temp', 'month_sin', 'week_sin', 'week_cos']  R2@5=0.434
+  forward selection, MLR, random CV
+    ['Temp', 'DO', 'week_sin', 'Flow', 'pH', 'EC', 'month_cos', 'week_cos', 'month_sin']  R2@5=0.580
+  forward selection, MLR, blocked CV
+    ['Temp', 'DO', 'pH', 'month_sin', 'Flow', 'month_cos', 'week_cos', 'week_sin', 'EC']  R2@5=0.441
+  random   MLR:0.557  Nea:0.950  RF:0.923  RF:0.894  RF:0.921
+  blocked  MLR:0.512  Nea:0.453  RF:0.388  RF:0.514  RF:0.406
+  chrono   MLR:-0.265  Nea:-0.005  RF:-0.719  RF:-0.525  RF:-0.710
+-- e1 done in 16.5 min
+== E2 dunns_NO3_N random
+      repeat 0: RMSE 0.03142 (finest) to 0.4349 (coarsest)
+      repeat 1: RMSE 0.03032 (finest) to 0.4561 (coarsest)
+      repeat 2: RMSE 0.03078 (finest) to 0.4347 (coarsest)
+      repeat 3: RMSE 0.03108 (finest) to 0.3951 (coarsest)
+      repeat 4: RMSE 0.03055 (finest) to 0.3944 (coarsest)
+    kneedle: 2.25 h [1.75, 2.25]  tolerance: 0.25 h [0.25, 0.25]  gain: nan h [nan, nan]
+== E2 dunns_NO3_N blocked
+      repeat 0: RMSE 0.3145 (finest) to 0.53 (coarsest)
+      repeat 1: RMSE 0.3266 (finest) to 0.517 (coarsest)
+      repeat 2: RMSE 0.325 (finest) to 0.4814 (coarsest)
+      repeat 3: RMSE 0.3186 (finest) to 0.4475 (coarsest)
+      repeat 4: RMSE 0.3252 (finest) to 0.4284 (coarsest)
+    kneedle: 6.50 h [1.25, 1.75]  tolerance: 68.50 h [39.75, 141.25]  gain: 68.50 h [57.00, 202.75]
+== E2 dunns_OPO4_P random
+      repeat 0: RMSE 0.003453 (finest) to 0.01171 (coarsest)
+      repeat 1: RMSE 0.003379 (finest) to 0.01133 (coarsest)
+      repeat 2: RMSE 0.003413 (finest) to 0.01139 (coarsest)
+      repeat 3: RMSE 0.00342 (finest) to 0.01184 (coarsest)
+      repeat 4: RMSE 0.003528 (finest) to 0.01139 (coarsest)
+    kneedle: 12.00 h [8.00, 10.00]  tolerance: 4.00 h [2.00, 4.00]  gain: nan h [nan, nan]
+== E2 dunns_OPO4_P blocked
+      repeat 0: RMSE 0.01275 (finest) to 0.01379 (coarsest)
+      repeat 1: RMSE 0.01346 (finest) to 0.01327 (coarsest)
+      repeat 2: RMSE 0.01318 (finest) to 0.01303 (coarsest)
+      repeat 3: RMSE 0.01339 (finest) to 0.01409 (coarsest)
+      repeat 4: RMSE 0.01313 (finest) to 0.01288 (coarsest)
+    kneedle: 14.00 h [4.00, 12.00]  tolerance: 566.00 h [310.00, 720.00]  gain: 310.00 h [152.00, 720.00]
+== E2 shelby_NO3_N random
+      repeat 0: RMSE 0.02954 (finest) to 0.3084 (coarsest)
+      repeat 1: RMSE 0.02952 (finest) to 0.3274 (coarsest)
+      repeat 2: RMSE 0.03002 (finest) to 0.3188 (coarsest)
+      repeat 3: RMSE 0.02961 (finest) to 0.3083 (coarsest)
+      repeat 4: RMSE 0.02981 (finest) to 0.3505 (coarsest)
+    kneedle: 1.75 h [1.75, 2.25]  tolerance: 0.25 h [0.25, 0.25]  gain: nan h [nan, nan]
+== E2 shelby_NO3_N blocked
+      repeat 0: RMSE 0.3707 (finest) to 0.356 (coarsest)
+      repeat 1: RMSE 0.3639 (finest) to 0.3659 (coarsest)
+      repeat 2: RMSE 0.3648 (finest) to 0.3543 (coarsest)
+      repeat 3: RMSE 0.3655 (finest) to 0.3328 (coarsest)
+      repeat 4: RMSE 0.3671 (finest) to 0.3809 (coarsest)
+    kneedle: 0.75 h [0.75, 3.25]  tolerance: 720.00 h [720.00, 720.00]  gain: 720.00 h [600.75, 720.00]
+== E2 shelby_OPO4_P random
+      repeat 0: RMSE 0.002248 (finest) to 0.008713 (coarsest)
+      repeat 1: RMSE 0.002183 (finest) to 0.006887 (coarsest)
+      repeat 2: RMSE 0.002258 (finest) to 0.006411 (coarsest)
+      repeat 3: RMSE 0.002285 (finest) to 0.008144 (coarsest)
+      repeat 4: RMSE 0.002342 (finest) to 0.007631 (coarsest)
+    kneedle: 10.00 h [8.00, 12.00]  tolerance: 4.00 h [2.00, 6.00]  gain: 4.00 h [4.00, 4.00]
+== E2 shelby_OPO4_P blocked
+      repeat 0: RMSE 0.005328 (finest) to 0.005596 (coarsest)
+      repeat 1: RMSE 0.005673 (finest) to 0.005451 (coarsest)
+      repeat 2: RMSE 0.005707 (finest) to 0.00646 (coarsest)
+      repeat 3: RMSE 0.004936 (finest) to 0.008139 (coarsest)
+      repeat 4: RMSE 0.005142 (finest) to 0.006931 (coarsest)
+    kneedle: 8.00 h [4.00, 8.00]  tolerance: 638.00 h [14.00, 720.00]  gain: 638.00 h [8.00, 720.00]
+-- e2 done in 3.4 min
+== E3 NO3_N dunns -> shelby
+    Grab samples only:0.513  Local model (all targe:0.544  Transfer + grab sample:-0.817  Transfer, raw sensors:-1.898  Transfer, standardised:-1.840
+== E3 NO3_N shelby -> dunns
+    Grab samples only:0.628  Local model (all targe:0.661  Transfer + grab sample:0.385  Transfer, raw sensors:-0.143  Transfer, standardised:0.080
+== E3 OPO4_P dunns -> shelby
+    Grab samples only:0.073  Local model (all targe:-0.802  Transfer + grab sample:-0.051  Transfer, raw sensors:-0.527  Transfer, standardised:-0.958
+== E3 OPO4_P shelby -> dunns
+    Grab samples only:0.629  Local model (all targe:0.718  Transfer + grab sample:0.312  Transfer, raw sensors:0.328  Transfer, standardised:0.242
+-- e3 done in 1.5 min
+== E4 dunns_NO3_N
+                     r2  rmse_high_flow  bias_top10
+method                                             
+hampel           0.4725          0.6792     -0.6079
+if_multivariate  0.4826          0.7403     -0.8329
+if_target        0.5147          0.6124     -1.0149
+none             0.4832          0.6761     -0.5887
+== E4 dunns_OPO4_P
+                     r2  rmse_high_flow  bias_top10
+method                                             
+hampel           0.3150          0.0137     -0.0121
+if_multivariate  0.3022          0.0131     -0.0114
+if_target        0.2328          0.0141     -0.0151
+none             0.2577          0.0128     -0.0122
+== E4 shelby_NO3_N
+                     r2  rmse_high_flow  bias_top10
+method                                             
+hampel           0.5458          0.6585     -0.8888
+if_multivariate  0.5228          0.7832     -1.0245
+if_target        0.5147          0.6657     -1.1350
+none             0.5508          0.6432     -0.8634
+== E4 shelby_OPO4_P
+                     r2  rmse_high_flow  bias_top10
+method                                             
+hampel           0.5702          0.0091     -0.0063
+if_multivariate  0.6053          0.0085     -0.0056
+if_target        0.6268          0.0090     -0.0068
+none             0.5605          0.0086     -0.0065
+-- e4 done in 1.1 min
+
+##### 2026-11-16 22:20:02 experiments=['e3']
+== E3 NO3_N dunns -> shelby
+    Grab samples only:0.513  Local model (all targe:0.544  Transfer + grab sample:-0.817  Transfer + offset from:0.143  Transfer, raw sensors:-1.898  Transfer, standardised:-1.840
+== E3 NO3_N shelby -> dunns
+    Grab samples only:0.628  Local model (all targe:0.661  Transfer + grab sample:0.385  Transfer + offset from:0.585  Transfer, raw sensors:-0.143  Transfer, standardised:0.080
+== E3 OPO4_P dunns -> shelby
+    Grab samples only:0.073  Local model (all targe:-0.802  Transfer + grab sample:-0.051  Transfer + offset from:-1.295  Transfer, raw sensors:-0.527  Transfer, standardised:-0.958
+== E3 OPO4_P shelby -> dunns
+    Grab samples only:0.629  Local model (all targe:0.718  Transfer + grab sample:0.312  Transfer + offset from:-0.062  Transfer, raw sensors:0.328  Transfer, standardised:0.242
+-- e3 done in 1.6 min
+
+##### 2026-11-16 22:22:03 experiments=['e4']
+== E4 dunns_NO3_N
+                     r2  rmse_high_flow  bias_top10
+method                                             
+hampel           0.4829          0.6765     -0.6114
+if_multivariate  0.4906          0.7353     -0.8339
+if_target        0.5192          0.6160     -1.0151
+none             0.4916          0.6695     -0.5906
+== E4 dunns_OPO4_P
+                     r2  rmse_high_flow  bias_top10
+method                                             
+hampel           0.2903          0.0122     -0.0129
+if_multivariate  0.3168          0.0128     -0.0123
+if_target        0.2367          0.0137     -0.0162
+none             0.2692          0.0125     -0.0132
+== E4 shelby_NO3_N
+                     r2  rmse_high_flow  bias_top10
+method                                             
+hampel           0.5436          0.6377     -0.8472
+if_multivariate  0.5127          0.7819     -1.0240
+if_target        0.5111          0.6624     -1.1239
+none             0.5441          0.6401     -0.8557
+== E4 shelby_OPO4_P
+                     r2  rmse_high_flow  bias_top10
+method                                             
+hampel           0.5564          0.0084     -0.0064
+if_multivariate  0.6179          0.0085     -0.0053
+if_target        0.6303          0.0090     -0.0068
+none             0.5763          0.0086     -0.0063
+-- e4 done in 1.1 min
+
+##### 2026-12-06 13:44:26 experiments=['e5']
+== E5 dunns_NO3_N
+  [dunns_NO3_N hydro] rows_final=89238, n_features=22
+  blocked  HistGBR (9 pred):0.385 | HistGBR + hydro:0.593 | MLR, paper (5 pred):0.197 | RF + hydro:0.586 | RF, paper (5 pred):0.286 | Ridge + hydro:0.336
+  chrono   HistGBR (9 pred):-0.591 | HistGBR + hydro:0.203 | MLR, paper (5 pred):0.354 | RF + hydro:0.447 | RF, paper (5 pred):-0.046 | Ridge + hydro:0.452
+== E5 dunns_OPO4_P
+  [dunns_OPO4_P hydro] rows_final=3120, n_features=22
+  blocked  HistGBR (9 pred):-0.511 | HistGBR + hydro:-0.526 | MLR, paper (5 pred):-0.103 | RF + hydro:-0.346 | RF, paper (5 pred):-0.582 | Ridge + hydro:-0.236
+  chrono   HistGBR (9 pred):-1.414 | HistGBR + hydro:-1.114 | MLR, paper (5 pred):-0.169 | RF + hydro:-0.801 | RF, paper (5 pred):-1.474 | Ridge + hydro:-2.070
+== E5 shelby_NO3_N
+  [shelby_NO3_N hydro] rows_final=108227, n_features=22
+  blocked  HistGBR (9 pred):0.546 | HistGBR + hydro:0.727 | MLR, paper (5 pred):0.623 | RF + hydro:0.728 | RF, paper (5 pred):0.556 | Ridge + hydro:0.687
+  chrono   HistGBR (9 pred):0.677 | HistGBR + hydro:0.799 | MLR, paper (5 pred):0.706 | RF + hydro:0.813 | RF, paper (5 pred):0.642 | Ridge + hydro:0.774
+== E5 shelby_OPO4_P
+  [shelby_OPO4_P hydro] rows_final=3295, n_features=22
+  blocked  HistGBR (9 pred):0.358 | HistGBR + hydro:0.460 | MLR, paper (5 pred):0.513 | RF + hydro:0.537 | RF, paper (5 pred):0.358 | Ridge + hydro:0.492
+  chrono   HistGBR (9 pred):-0.660 | HistGBR + hydro:-0.661 | MLR, paper (5 pred):-0.257 | RF + hydro:-0.598 | RF, paper (5 pred):-0.768 | Ridge + hydro:-0.525
+-- e5 done in 3.3 min

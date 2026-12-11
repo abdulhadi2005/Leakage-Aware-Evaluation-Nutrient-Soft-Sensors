@@ -1,0 +1,93 @@
+{
+  "case": {
+    "station": "shelby",
+    "target": "OPO4_P",
+    "contamination": 0.2,
+    "base_min": 120,
+    "start": "2018-10-19",
+    "end": "2020-10-19"
+  },
+  "prep": {
+    "rows_in_period": 70272,
+    "target_nan_raw": 66158,
+    "target_outliers_removed": 802,
+    "rows_with_target": 3312,
+    "rows_final": 3301
+  },
+  "n_work": 2641,
+  "n_test": 660,
+  "grid_combinations": 216,
+  "best_params": {
+    "bootstrap": false,
+    "max_depth": 30,
+    "max_features": "sqrt",
+    "min_samples_leaf": 6,
+    "min_samples_split": 6
+  },
+  "tune_cv_r2": 0.9224583699495652,
+  "n_trees": 10,
+  "best5_rf": [
+    "Temp",
+    "Flow",
+    "week_sin",
+    "EC",
+    "DO"
+  ],
+  "best5_mlr": [
+    "Temp",
+    "DO",
+    "week_sin",
+    "Flow",
+    "pH"
+  ],
+  "test_rf5": {
+    "r2": 0.9258323441641825,
+    "rmse": 0.0022483188803511358
+  },
+  "test_mlr5": {
+    "r2": 0.5691800912465586,
+    "rmse": 0.005418742494849202
+  },
+  "test_rf9": {
+    "r2": 0.9237529243607533,
+    "rmse": 0.002279618783849468
+  },
+  "test_mlr9": {
+    "r2": 0.5720901676319043,
+    "rmse": 0.005400410387436515
+  },
+  "knee": {
+    "knee_freq_hz": 2.3148148148148147e-05,
+    "osf_interval_min": 720.0,
+    "osf_interval_h": 12.0,
+    "osf_test_rmse": 0.0031338745650902446,
+    "osf_test_r2": 0.8559006714909094
+  },
+  "four_freq": [
+    {
+      "training_data": "monthly",
+      "interval_min": 43200,
+      "r2": -0.11389489314485912,
+      "rmse": 0.008713100784036878
+    },
+    {
+      "training_data": "daily",
+      "interval_min": 1440,
+      "r2": 0.7290802925141215,
+      "rmse": 0.0042970551747270646
+    },
+    {
+      "training_data": "optimal (12.0 h)",
+      "interval_min": 720,
+      "r2": 0.8559006714909094,
+      "rmse": 0.0031338745650902446
+    },
+    {
+      "training_data": "2-h (native)",
+      "interval_min": 120,
+      "r2": 0.9258323441641825,
+      "rmse": 0.0022483188803511353
+    }
+  ],
+  "runtime_s": 72.4580352306366
+}

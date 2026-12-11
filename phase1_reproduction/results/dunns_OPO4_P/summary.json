@@ -1,0 +1,93 @@
+{
+  "case": {
+    "station": "dunns",
+    "target": "OPO4_P",
+    "contamination": 0.2,
+    "base_min": 120,
+    "start": "2017-04-26",
+    "end": "2019-08-06"
+  },
+  "prep": {
+    "rows_in_period": 79968,
+    "target_nan_raw": 75876,
+    "target_outliers_removed": 754,
+    "rows_with_target": 3338,
+    "rows_final": 3147
+  },
+  "n_work": 2516,
+  "n_test": 631,
+  "grid_combinations": 216,
+  "best_params": {
+    "bootstrap": false,
+    "max_depth": 30,
+    "max_features": "sqrt",
+    "min_samples_leaf": 6,
+    "min_samples_split": 6
+  },
+  "tune_cv_r2": 0.9097311666701003,
+  "n_trees": 10,
+  "best5_rf": [
+    "week_sin",
+    "Flow",
+    "Temp",
+    "pH",
+    "week_cos"
+  ],
+  "best5_mlr": [
+    "month_cos",
+    "EC",
+    "week_cos",
+    "Flow",
+    "Temp"
+  ],
+  "test_rf5": {
+    "r2": 0.9222170414762255,
+    "rmse": 0.003452921375917447
+  },
+  "test_mlr5": {
+    "r2": 0.27470598205933694,
+    "rmse": 0.010543905582856197
+  },
+  "test_rf9": {
+    "r2": 0.9208991925716856,
+    "rmse": 0.0034820493252441494
+  },
+  "test_mlr9": {
+    "r2": 0.2928628774466464,
+    "rmse": 0.010411091875435301
+  },
+  "knee": {
+    "knee_freq_hz": 2.777777777777778e-05,
+    "osf_interval_min": 600.0,
+    "osf_interval_h": 10.0,
+    "osf_test_rmse": 0.0047500488533210065,
+    "osf_test_r2": 0.8528001960888776
+  },
+  "four_freq": [
+    {
+      "training_data": "monthly",
+      "interval_min": 43200,
+      "r2": 0.10523044637636325,
+      "rmse": 0.01171116391213401
+    },
+    {
+      "training_data": "daily",
+      "interval_min": 1440,
+      "r2": 0.7249984365752238,
+      "rmse": 0.006492501250975711
+    },
+    {
+      "training_data": "optimal (10.0 h)",
+      "interval_min": 600,
+      "r2": 0.8528001960888776,
+      "rmse": 0.004750048853321006
+    },
+    {
+      "training_data": "2-h (native)",
+      "interval_min": 120,
+      "r2": 0.9222170414762255,
+      "rmse": 0.003452921375917447
+    }
+  ],
+  "runtime_s": 70.74988007545471
+}
